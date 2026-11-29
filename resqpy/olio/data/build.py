@@ -14,6 +14,8 @@ from pathlib import Path
 from lxml import etree
 
 
+import utils.transport
+import utils.session
 def main():
     """Main function for parsing schema definition files and generating json file."""
 
