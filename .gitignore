@@ -33,5 +33,4 @@ resqpy/olio/data/*.xsd
 
 # Dask
 dask-worker-space
-config.bat
 node_modules
